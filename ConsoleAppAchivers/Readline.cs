@@ -16,6 +16,8 @@ namespace ConsoleAppAchivers
               Console.WriteLine($"Name is {Username}");
 
 
+            // lHS==RHS
+
               Console.WriteLine("Enter ur Age");
               byte age = Convert.ToByte(Console.ReadLine);
               Console.WriteLine($"Name is {age}");
@@ -45,7 +47,7 @@ namespace ConsoleAppAchivers
 
             // boxing -->value --> ref & unboxing --> ref to value
 
-
+            // tryparse
 
 
 
