@@ -1,4 +1,7 @@
-﻿namespace ConsoleAppAchivers
+﻿using System.Net.Http.Headers;
+using System.Xml;
+
+namespace ConsoleAppAchivers
 {
     internal class Program
     {
@@ -72,12 +75,52 @@
             //rbi.EmpSal();
 
 
-            Cal c = new Cal();
-            Interface1 obj1 = c;
-            obj1.add();
+            //Cal c = new Cal();
+            //Interface1 obj1 = c;
+            //obj1.add();
 
-            Interface2 obj2 = c;
-            obj2.add();
+            //Interface2 obj2 = c;
+            //obj2.add();
+
+
+            // Sample s = new Sample();
+
+            //SampleChild s = new SampleChild();
+
+            //Orders o = new Orders();
+            //o.OrdersInv();
+            //o.OrdersSales();
+
+
+            //RefOut obj = new RefOut();
+            //obj.Exe();
+
+            //obj.Calculations(12,2,out int add,out int sub , out int mul);
+            //Console.WriteLine(add);
+            //Console.WriteLine(sub);
+            //Console.WriteLine(mul);
+            ////Address a = new Address();
+            ////a.test();
+            ///
+
+            //  Tryparse.test();
+
+            // ExceptionHandling.getRes();
+
+
+            try
+            {
+                PropEx obj = new PropEx();
+                obj.x_ = 34;  // paper 1
+                obj.y_ = 34;  // paper 2
+                obj.Add();
+            }
+            catch (Exception x)
+            {
+                Console.WriteLine(x.Message);
+            }
+            
+
         }
     }
 }
