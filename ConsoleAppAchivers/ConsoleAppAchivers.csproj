@@ -8,4 +8,10 @@
     <AllowUnsafeBlocks>true</AllowUnsafeBlocks>
   </PropertyGroup>
 
+  <ItemGroup>
+    <Reference Include="MathOps">
+      <HintPath>..\..\MathOps\MathOps\bin\Debug\net8.0\MathOps.dll</HintPath>
+    </Reference>
+  </ItemGroup>
+
 </Project>

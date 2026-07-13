@@ -1,4 +1,5 @@
-﻿using System.Net.Http.Headers;
+﻿using MathOps;
+using System.Net.Http.Headers;
 using System.Xml;
 
 namespace ConsoleAppAchivers
@@ -108,19 +109,79 @@ namespace ConsoleAppAchivers
             // ExceptionHandling.getRes();
 
 
-            try
-            {
-                PropEx obj = new PropEx();
-                obj.x_ = 34;  // paper 1
-                obj.y_ = 34;  // paper 2
-                obj.Add();
-            }
-            catch (Exception x)
-            {
-                Console.WriteLine(x.Message);
-            }
-            
+            //try
+            //{
+            //    PropEx obj = new PropEx();
+            //    obj.x_ = 34;  // paper 1
+            //    obj.y_ = 34;  // paper 2
+            //    obj.Add();
+            //}
+            //catch (Exception x)
+            //{
+            //    Console.WriteLine(x.Message);
+            //}
 
+            //MathCal.Add(12, 2);
+
+            // generics 
+
+            //GenMethod obj = new GenMethod();
+            //obj.add(234, 45);
+
+
+            //obj.M1<int>(3);
+            //obj.M1<string>("hi");
+            //obj.M1<bool>(true);
+            //obj.Test<int>(234);
+            //obj.Test<string>("hi");
+
+            //obj.M2<int, int>(123, 235);
+            //obj.M2<string, bool>("HI", true);
+
+            // collections 
+
+
+            //GenClass<int> type = new GenClass<int>();  // has been by microsoft
+            //type.M1(234);
+            //type.M2(234);
+            //type.M3(234);
+            //type.M4(234);
+
+            //   CollectionsExamples obj = new CollectionsExamples();
+            //   obj.Ex3();
+
+            //ClassData obj = new ClassData();
+            //obj.Adddata();
+
+            // Myclass obj = new Myclass();
+
+
+            //// single cast
+
+            //Del1 d1 = new Del1(obj.Add);
+            //d1.Invoke();
+            //Del1 d2 = new Del1(obj.Sub);
+            //d2.Invoke();
+
+
+
+            ////multi cast
+            //Del2 d3 = new Del2(obj.Mul);
+            //d3 += new Del2(obj.Div);
+            //d3 -= new Del2(obj.rem);
+            //d3.Invoke(12, 2);
+
+            Mydel obj = delegate ()
+            {
+                Console.WriteLine("my unnmed funtion");
+            };
+            obj.Invoke();
+
+            Mydel obj1 = () =>
+            {
+                Console.WriteLine("Annomous fun");
+            };
+            obj1.Invoke();
         }
     }
 }
