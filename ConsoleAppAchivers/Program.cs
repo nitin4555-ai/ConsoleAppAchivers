@@ -6,7 +6,7 @@ namespace ConsoleAppAchivers
 {
     internal class Program
     {
-        static void Main(string[] args)
+        static async Task Main(string[] args)
         {
             /*System.Console.WriteLine("Hello, World!");
 
@@ -171,17 +171,43 @@ namespace ConsoleAppAchivers
             //d3 -= new Del2(obj.rem);
             //d3.Invoke(12, 2);
 
-            Mydel obj = delegate ()
-            {
-                Console.WriteLine("my unnmed funtion");
-            };
-            obj.Invoke();
+            //Mydel obj = delegate ()
+            //{
+            //    Console.WriteLine("my unnmed funtion");
+            //};
+            //obj.Invoke();
 
-            Mydel obj1 = () =>
-            {
-                Console.WriteLine("Annomous fun");
-            };
-            obj1.Invoke();
+            //Mydel obj1 = () =>
+            //{
+            //    Console.WriteLine("Annomous fun");
+            //};
+            //obj1.Invoke();
+
+
+            //Products p = new Products();
+            //p.ProductsInventory();
+            //p.ProductsSales();
+            //p.ProductsSales1();
+            //p.ProductsSales2();
+
+            //MultiThreading m = new MultiThreading();
+
+
+            //Thread t = new Thread(m.M1);
+            //Thread t1 = new Thread(m.M2);
+            //t.Start();
+            //t1.Start();
+
+            WordCount obj = new WordCount();
+            //obj.Exe();
+
+            Task t = new Task(obj.Exe1);
+            t.Start();
+            t.Wait();
+
+            Console.ReadLine();
+
+
         }
     }
 }
