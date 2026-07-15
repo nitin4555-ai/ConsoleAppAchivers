@@ -198,16 +198,19 @@ namespace ConsoleAppAchivers
             //t.Start();
             //t1.Start();
 
-            WordCount obj = new WordCount();
+            // WordCount obj = new WordCount();
             //obj.Exe();
 
-            Task t = new Task(obj.Exe1);
-            t.Start();
-            t.Wait();
+            // Task t = new Task(obj.Exe1);
+            // t.Start();
+            // t.Wait();
 
-            Console.ReadLine();
+            // Console.ReadLine();
 
 
+
+            LINQ obj = new LINQ();
+            obj.test();
         }
     }
 }
